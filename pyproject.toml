@@ -1,0 +1,12 @@
+[project]
+name = "level-no-01"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "litellm>=1.74.12",
+    "openai-agents>=0.2.3",
+    "openai-sdk>=0.1.0",
+    "python-dotenv>=1.1.1",
+]
